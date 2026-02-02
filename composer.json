@@ -1,9 +1,9 @@
 {
   "name": "j7mbo/twitter-api-php",
-  "description": "Simple PHP Wrapper for Twitter API v1.1 calls",
-  "version": "0.1",
+  "description": "Simple PHP Wrapper for Twitter API v1.1 calls with comprehensive data fetching application",
+  "version": "2.0",
   "type": "library",
-  "keywords": ["twitter", "PHP", "API"],
+  "keywords": ["twitter", "x", "PHP", "API", "data", "fetcher", "scraper"],
   "homepage": "https://github.com/j7mbo/twitter-api-php",
   "license": "GNU Public License",
   "authors": [
@@ -12,7 +12,23 @@
       "homepage": "https://github.com/j7mbo/twitter-api-php"
     }
   ],
+  "require": {
+    "php": ">=7.0",
+    "ext-curl": "*",
+    "ext-sqlite3": "*"
+  },
   "autoload": {
-    "files": ["TwitterAPIExchange.php"]
+    "files": [
+      "TwitterAPIExchange.php",
+      "XDataFetcherApp.php"
+    ]
+  },
+  "bin": [
+    "fetch_x_data.php"
+  ],
+  "scripts": {
+    "example": "php example_usage.php",
+    "search": "php fetch_x_data.php search",
+    "help": "php fetch_x_data.php help"
   }
 }
