@@ -1,0 +1,38 @@
+# Data directory - contains fetched data
+data/
+*.db
+*.db-journal
+
+# Logs
+*.log
+*.txt
+
+# Environment and config files with credentials
+.env
+config.php
+credentials.php
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Composer
+vendor/
+composer.lock
+
+# OS files
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.backup
